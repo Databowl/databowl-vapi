@@ -2,3 +2,4 @@
 vendor
 examples/config.php
 composer.lock
+.phpunit.result.cache
