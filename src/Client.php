@@ -24,7 +24,7 @@ class Client
      * @param ClientConfig $config
      * @param HttpClientInterface|null $httpClient
      */
-    public function __construct(ClientConfig $config, HttpClientInterface $httpClient = null)
+    public function __construct(ClientConfig $config, ?HttpClientInterface $httpClient = null)
     {
         $this->config = $config;
         $this->httpClient = is_null($httpClient) ? $this->createHttpClient() : $httpClient;
